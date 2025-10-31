@@ -1,4 +1,4 @@
-package com.example.mixin.client;
+package com.matheus.mixin.client;
 
 import net.minecraft.client.MinecraftClient;
 import org.spongepowered.asm.mixin.Mixin;

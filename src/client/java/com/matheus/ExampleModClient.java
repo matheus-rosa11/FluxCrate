@@ -1,4 +1,4 @@
-package com.example;
+package com.matheus;
 
 import net.fabricmc.api.ClientModInitializer;
 
