@@ -19,7 +19,7 @@ public class BlockRegistry {
             FabricBlockSettings
                     .create()
                     .mapColor(MapColor.IRON_GRAY)
-                    .strength(2.5f, 6.0f)
+                    .strength(2.0f, 6.0f)
                     .sounds(BlockSoundGroup.METAL)
                     .requiresTool()
     );

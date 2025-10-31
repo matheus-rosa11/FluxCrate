@@ -1,5 +1,6 @@
 package com.matheus.fluxcrate;
 
+import com.matheus.fluxcrate.registry.BlockEntityRegistry;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -24,6 +25,8 @@ public class FluxCrate implements ModInitializer {
         try {
             BlockRegistry.registerAll();
             ItemRegistry.registerAll();
+            BlockEntityRegistry.registerAll();
+            LOGGER.info("[FluxCrate] Pronto.");
         } catch (Exception e) {
             LOGGER.error("[FluxCrate] Falha ao registrar componentes do mod", e);
         }
